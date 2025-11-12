@@ -1,0 +1,1 @@
+ALERT_URL = 'https://api.opsgenie.com/v2/alerts'

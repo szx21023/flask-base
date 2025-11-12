@@ -1,0 +1,6 @@
+class BaseConfig:
+    JWT_SECRET_KEY = ''
+    JWT_ACCESS_TOKEN_EXPIRES_SECONDS = 86400 # Access Token 有效 1 天
+    JWT_REFRESH_TOKEN_EXPIRES_SECONDS = 86400*7 # Refresh Token 有效 7 天
+    SQLALCHEMY_DATABASE_URI = 'sqlite:///app.db'
+    SQLALCHEMY_TRACK_MODIFICATIONS = False
