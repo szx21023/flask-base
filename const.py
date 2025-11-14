@@ -1,0 +1,13 @@
+LOG_DEFAULT_LOGGER_NAME = "uwsgi"
+LOG_FMT = '%(asctime)s %(filename)s %(levelname)s: %(message)s'
+
+JWT_TOKEN_INVALID_MESSAGE = 'Token 不合法，請重新登入'
+JWT_TOKEN_EXPIRED_MESSAGE = 'Token 已過期，請重新登入'
+
+CELERY_CONFIG = ["CELERY_APP", "CELERY_BROKER_URL", "CELERY_BACKEND_URL"]
+
+DT_YYYY_MM_01_00_00_00_FORMAT = "%Y-%m-01T00:00:00"
+DT_YYYY_MM_DD_00_00_00_FORMAT = "%Y-%m-%dT00:00:00"
+DT_YYYY_MM_DD_HH_MM_SS_FORMAT = "%Y-%m-%dT%H:%M:%S"
+DT_YYYY_MM_DD_FORMAT = '%Y-%m-%d'
+DT_YYYY_MM_FORMAT = '%Y-%m'
